@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Waiting Room</title>
+	<script src="/socket.io/socket.io.js"></script>
+	<link rel="stylesheet" href="/public/css/main.css" />
+</head>
+<body>
+	<div class="container">
+		<h2>Menunggu ujian dimulai...</h2>
+		<p>Ujian: <%= exam.title %></p>
+	</div>
+	<script>
+		const examId = '<%= exam.id %>';
+		const socket = io();
+		socket.on(`exam:${examId}:started`, () => {
+			window.location.href = '/exam';
+		});
+		setInterval(async () => {
+			const res = await fetch('/api/exam-status');
+			if (res.ok) {
+				const data = await res.json();
+				if (data.status === 'running') window.location.href = '/exam';
+			}
+		}, 5000);
+	</script>
+</body>
+</html>

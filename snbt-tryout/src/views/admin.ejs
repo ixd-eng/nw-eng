@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Admin</title>
+	<link rel="stylesheet" href="/public/css/main.css" />
+</head>
+<body>
+	<div class="container">
+		<h1>Admin - Sesi Ujian</h1>
+		<form method="post" action="/admin/exams">
+			<input name="title" placeholder="Judul Ujian" required />
+			<input name="token" placeholder="Token" required />
+			<input name="duration_minutes" type="number" placeholder="Durasi (menit)" value="195" required />
+			<button type="submit">Buat</button>
+		</form>
+		<hr />
+		<table>
+			<thead>
+				<tr><th>Judul</th><th>Token</th><th>Status</th><th>Aksi</th></tr>
+			</thead>
+			<tbody>
+				<% exams.forEach(exam => { %>
+				<tr>
+					<td><%= exam.title %></td>
+					<td><%= exam.token %></td>
+					<td><%= exam.status %></td>
+					<td>
+						<form method="post" action="/admin/exams/<%= exam.id %>/start" style="display:inline">
+							<button type="submit">Mulai</button>
+						</form>
+					</td>
+				</tr>
+				<% }) %>
+			</tbody>
+		</table>
+	</div>
+</body>
+</html>
