@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeldFrame Pro - Spesialis Pengelasan Rangka & Konstruksi</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="welding-sparks"></div>
+            <h2 class="loading-text">WeldFrame Pro</h2>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-fire"></i>
+                <span>WeldFrame Pro</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Beranda</a></li>
+                <li><a href="#services" class="nav-link">Layanan</a></li>
+                <li><a href="#projects" class="nav-link">Proyek</a></li>
+                <li><a href="#about" class="nav-link">Tentang</a></li>
+                <li><a href="#contact" class="nav-link">Kontak</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="welding-animation"></div>
+            <div class="sparks-container">
+                <div class="spark"></div>
+                <div class="spark"></div>
+                <div class="spark"></div>
+                <div class="spark"></div>
+                <div class="spark"></div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">PENGELASAN</span>
+                <span class="title-line highlight">PROFESIONAL</span>
+                <span class="title-line">RANGKA & KONSTRUKSI</span>
+            </h1>
+            <p class="hero-subtitle">Spesialis pengelasan rangka berkualitas tinggi dengan teknologi modern dan tenaga ahli berpengalaman</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('contact')">
+                    <i class="fas fa-phone"></i>
+                    Hubungi Kami
+                </button>
+                <button class="btn btn-secondary" onclick="scrollToSection('projects')">
+                    <i class="fas fa-eye"></i>
+                    Lihat Proyek
+                </button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Layanan Kami</h2>
+                <p class="section-subtitle">Solusi lengkap untuk kebutuhan pengelasan dan konstruksi rangka</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-icon">
+                        <i class="fas fa-hammer"></i>
+                    </div>
+                    <h3>Pengelasan Rangka Baja</h3>
+                    <p>Konstruksi rangka baja berkualitas tinggi untuk bangunan industri dan komersial dengan standar SNI</p>
+                    <ul class="service-features">
+                        <li>Rangka bangunan</li>
+                        <li>Struktur atap</li>
+                        <li>Kanopi & pergola</li>
+                    </ul>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3>Konstruksi Industri</h3>
+                    <p>Pengelasan untuk kebutuhan industri dengan presisi tinggi dan daya tahan maksimal</p>
+                    <ul class="service-features">
+                        <li>Mesin & equipment</li>
+                        <li>Conveyor system</li>
+                        <li>Storage tank</li>
+                    </ul>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-wrench"></i>
+                    </div>
+                    <h3>Fabrikasi Custom</h3>
+                    <p>Pembuatan komponen khusus sesuai spesifikasi dengan teknologi pengelasan modern</p>
+                    <ul class="service-features">
+                        <li>Design custom</li>
+                        <li>Prototyping</li>
+                        <li>Mass production</li>
+                    </ul>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Maintenance & Repair</h3>
+                    <p>Layanan perbaikan dan maintenance struktur baja dengan response time cepat</p>
+                    <ul class="service-features">
+                        <li>Emergency repair</li>
+                        <li>Preventive maintenance</li>
+                        <li>Structural upgrade</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Proyek Terbaru</h2>
+                <p class="section-subtitle">Hasil kerja terbaik kami dalam pengelasan dan konstruksi</p>
+            </div>
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="building">Bangunan</button>
+                <button class="filter-btn" data-filter="industrial">Industri</button>
+                <button class="filter-btn" data-filter="custom">Custom</button>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-category="building">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Rangka Gudang Industri</h3>
+                                <p>Konstruksi rangka baja untuk gudang 2000m²</p>
+                                <button class="view-project">Lihat Detail</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="industrial">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Conveyor System</h3>
+                                <p>Fabrikasi sistem conveyor untuk pabrik</p>
+                                <button class="view-project">Lihat Detail</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="building">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Kanopi Modern</h3>
+                                <p>Desain kanopi minimalis untuk area parkir</p>
+                                <button class="view-project">Lihat Detail</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="custom">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Custom Machinery Frame</h3>
+                                <p>Rangka mesin khusus untuk industri otomotif</p>
+                                <button class="view-project">Lihat Detail</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="industrial">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Storage Tank</h3>
+                                <p>Tangki penyimpanan dengan kapasitas 5000L</p>
+                                <button class="view-project">Lihat Detail</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="building">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Struktur Atap</h3>
+                                <p>Rangka atap bentang lebar 30 meter</p>
+                                <button class="view-project">Lihat Detail</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Tentang WeldFrame Pro</h2>
+                    <p class="about-description">
+                        Dengan pengalaman lebih dari 15 tahun di bidang pengelasan dan konstruksi, WeldFrame Pro telah menjadi 
+                        pilihan utama untuk proyek-proyek besar di seluruh Indonesia. Kami mengombinasikan keahlian tradisional 
+                        dengan teknologi modern untuk menghasilkan karya berkualitas tinggi.
+                    </p>
+                    <div class="stats-container">
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="500">0</div>
+                            <div class="stat-label">Proyek Selesai</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="15">0</div>
+                            <div class="stat-label">Tahun Pengalaman</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="50">0</div>
+                            <div class="stat-label">Tenaga Ahli</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="100">0</div>
+                            <div class="stat-label">Klien Puas</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-features">
+                    <div class="feature-item">
+                        <i class="fas fa-certificate"></i>
+                        <h4>Sertifikasi SNI</h4>
+                        <p>Semua pekerjaan sesuai standar nasional Indonesia</p>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-clock"></i>
+                        <h4>Tepat Waktu</h4>
+                        <p>Komitmen menyelesaikan proyek sesuai timeline</p>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <h4>Garansi Kualitas</h4>
+                        <p>Garansi hasil kerja hingga 5 tahun</p>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-headset"></i>
+                        <h4>Support 24/7</h4>
+                        <p>Layanan konsultasi dan support sepanjang waktu</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Hubungi Kami</h2>
+                <p class="section-subtitle">Siap membantu mewujudkan proyek konstruksi impian Anda</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Alamat</h4>
+                            <p>Jl. Industri Raya No. 123<br>Jakarta Timur, DKI Jakarta</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Telepon</h4>
+                            <p>+62 21 8765 4321<br>+62 812 3456 7890</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>info@weldframepro.com<br>project@weldframepro.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Jam Operasional</h4>
+                            <p>Senin - Sabtu: 07:00 - 17:00<br>Minggu: Konsultasi Online</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Nama Lengkap" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Nomor Telepon" required>
+                        </div>
+                        <div class="form-group">
+                            <select id="service" name="service" required>
+                                <option value="">Pilih Layanan</option>
+                                <option value="rangka-baja">Pengelasan Rangka Baja</option>
+                                <option value="konstruksi-industri">Konstruksi Industri</option>
+                                <option value="fabrikasi-custom">Fabrikasi Custom</option>
+                                <option value="maintenance">Maintenance & Repair</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Deskripsikan proyek Anda..." rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            Kirim Pesan
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-fire"></i>
+                        <span>WeldFrame Pro</span>
+                    </div>
+                    <p>Spesialis pengelasan rangka dan konstruksi berkualitas tinggi dengan teknologi modern.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Layanan</h4>
+                    <ul>
+                        <li><a href="#">Pengelasan Rangka Baja</a></li>
+                        <li><a href="#">Konstruksi Industri</a></li>
+                        <li><a href="#">Fabrikasi Custom</a></li>
+                        <li><a href="#">Maintenance & Repair</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Perusahaan</h4>
+                    <ul>
+                        <li><a href="#">Tentang Kami</a></li>
+                        <li><a href="#">Proyek</a></li>
+                        <li><a href="#">Karir</a></li>
+                        <li><a href="#">Sertifikasi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontak</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +62 21 8765 4321</li>
+                        <li><i class="fas fa-envelope"></i> info@weldframepro.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Jakarta Timur</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 WeldFrame Pro. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
